@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harish Gulla | Data Analyst, Business Analyst, AI and ML Engineer</title>
+<meta name="description" content="Portfolio of Harish Gulla: data analyst and AI and ML engineer skilled in Python, SQL, Power BI, Tableau, Excel and computer vision.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+<style>
+:root{
+  --bg:#f5f9f6; --surface:#ffffff; --ink:#16271f; --muted:#51655a;
+  --line:#d6e4db; --accent:#1f4fd8; --accent-ink:#ffffff; --tag:#e2f0e8;
+  --band:#e6f1ea; --hero-a:#cfe6d9; --hero-b:#f5f9f6;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#0e1a15; --surface:#16261f; --ink:#e9f4ee; --muted:#a4b9ad;
+    --line:#274034; --accent:#7ea2ff; --accent-ink:#0e1a15; --tag:#1d3a2d;
+    --band:#12211b; --hero-a:#1c3b2e; --hero-b:#0e1a15;
+  }
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:'Manrope',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;font-size:16px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+
+/* Navigation */
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
+.brand{font-family:'Newsreader',serif;font-size:22px;font-weight:600;text-decoration:none}
+nav ul{display:flex;gap:26px;list-style:none}
+nav a{text-decoration:none;color:var(--muted);font-size:14px;font-weight:600}
+nav a:hover{color:var(--accent)}
+
+/* Hero */
+.hero{padding:88px 0 72px;background:linear-gradient(135deg,var(--hero-a),var(--hero-b) 70%)}
+.hero .wrap{display:grid;grid-template-columns:1.8fr 1fr;gap:56px;align-items:center}
+.roles{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.roles .label{margin-bottom:0}
+h1{font-family:'Newsreader',serif;font-weight:600;font-size:clamp(42px,6vw,68px);line-height:1.08;letter-spacing:-.02em;margin-bottom:22px}
+.lead{color:var(--muted);font-size:18px;max-width:56ch;margin-bottom:30px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:12px 22px;border-radius:8px;font-weight:700;font-size:15px;text-decoration:none;border:1.5px solid var(--accent)}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}
+.btn.primary:hover{opacity:.9}
+.btn.ghost{color:var(--accent)}
+.btn.ghost:hover{background:var(--tag)}
+.photo{justify-self:center;position:relative;width:min(100%,210px);aspect-ratio:4/5;border-radius:16px;overflow:hidden;background:var(--tag);border:1px solid var(--line);display:grid;place-items:center}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:center 10%}
+.photo .initials{position:absolute;font-family:'Newsreader',serif;font-size:80px;color:var(--accent);z-index:0}
+.photo img{position:relative;z-index:1}
+
+/* Sections */
+section{padding:72px 0;border-top:1px solid var(--line);background:var(--bg)}
+main>section:nth-of-type(even){background:var(--band)}
+.c-blue{--lbg:#dbe6ff;--lfg:#1a43b8;--lbd:#b5c9f7}
+.c-indigo{--lbg:#e5e3fb;--lfg:#4338ca;--lbd:#c9c5f3}
+.c-teal{--lbg:#d5f2ee;--lfg:#0b6b63;--lbd:#a8e0d9}
+.c-amber{--lbg:#fdf0c4;--lfg:#8a5a00;--lbd:#f1d98a}
+.c-orange{--lbg:#ffe4d1;--lfg:#b3470b;--lbd:#f7c4a1}
+.c-purple{--lbg:#f0e1fb;--lfg:#7b2ea8;--lbd:#dcbdf2}
+.c-green{--lbg:#d9f3dc;--lfg:#1d6b2c;--lbd:#add9b3}
+.c-rose{--lbg:#fde0e6;--lfg:#b0223f;--lbd:#f5b8c4}
+@media (prefers-color-scheme:dark){
+  .c-blue{--lbg:#1f3166;--lfg:#a9c1ff;--lbd:#2f4688}
+  .c-indigo{--lbg:#2b2863;--lfg:#c0bbff;--lbd:#403c8a}
+  .c-teal{--lbg:#0f3a3a;--lfg:#7fe0d5;--lbd:#1b5c5a}
+  .c-amber{--lbg:#4a3a0a;--lfg:#ffd66b;--lbd:#6e5712}
+  .c-orange{--lbg:#4a2a14;--lfg:#ffb88a;--lbd:#704020}
+  .c-purple{--lbg:#3b2354;--lfg:#e0b8ff;--lbd:#573479}
+  .c-green{--lbg:#173d20;--lfg:#8fe0a0;--lbd:#27592f}
+  .c-rose{--lbg:#4d1f2b;--lfg:#ffaac0;--lbd:#74303f}
+}
+.label{display:inline-block;background:var(--lbg,var(--tag));color:var(--lfg,var(--accent));border:1px solid var(--lbd,var(--line));padding:3px 12px;border-radius:999px;font-size:13px;font-weight:700;margin-bottom:12px}
+section .label{display:block;width:max-content}
+.entry .label{margin:0 0 8px}
+section .tags li{background:var(--surface);border:1px solid var(--line)}
+.photo{background:var(--surface)}
+h2{font-family:'Newsreader',serif;font-weight:600;font-size:34px;letter-spacing:-.01em;margin-bottom:34px}
+.about-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:48px}
+.about-grid p{color:var(--muted);margin-bottom:16px;max-width:62ch}
+.facts{list-style:none;border-left:3px solid var(--accent);padding-left:22px}
+.facts li{margin-bottom:16px}
+.facts b{display:block;font-size:14px;color:var(--muted);font-weight:600}
+
+/* Skills */
+.skill-groups{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.skill-groups h3{font-size:17px;margin-bottom:14px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none}
+.tags li{background:var(--tag);color:var(--ink);padding:5px 12px;border-radius:6px;font-size:14px;font-weight:600}
+
+/* Projects */
+.project{display:grid;grid-template-columns:220px 1fr;gap:32px;padding:30px 0;border-top:1px solid var(--line)}
+.project:first-of-type{border-top:0;padding-top:0}
+.project h3{font-size:19px;line-height:1.35}
+.project .kind{margin-top:10px}
+.project p{color:var(--muted);max-width:66ch;margin-bottom:14px}
+
+/* Experience and education */
+.entry{display:grid;grid-template-columns:220px 1fr;gap:32px;padding:24px 0;border-top:1px solid var(--line)}
+.entry:first-of-type{border-top:0;padding-top:0}
+.entry .when{color:var(--muted);font-size:15px;font-weight:600}
+.entry h3{font-size:18px}
+.entry p{color:var(--muted)}
+
+/* Contact */
+.contact-list{list-style:none;display:grid;gap:14px;font-size:18px}
+.contact-list i{width:28px;color:var(--accent)}
+.contact-list a{text-decoration:none;border-bottom:1px solid var(--line)}
+.contact-list a:hover{color:var(--accent);border-color:var(--accent)}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:14px}
+
+@media(max-width:820px){
+  nav{display:none}
+  .hero{padding:56px 0 48px}
+  .hero .wrap,.about-grid,.skill-groups,.project,.entry{grid-template-columns:1fr}
+  .project,.entry{gap:10px}
+  .photo{order:-1;width:150px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a href="#top" class="brand">Harish Gulla</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <div class="roles">
+        <span class="label c-blue">Data Analyst</span>
+        <span class="label c-indigo">Business Analyst</span>
+        <span class="label c-purple">AI and ML Engineer</span>
+      </div>
+      <h1>I turn business data into clear decisions.</h1>
+      <p class="lead">I build Power BI dashboards and SQL and Python analyses that show where a business is gaining or losing ground. As an AI and ML engineer, I also build and train deep learning models for computer vision.</p>
+      <div class="actions">
+        <a class="btn primary" href="#contact"><i class="fas fa-envelope"></i> Get in touch</a>
+        <a class="btn ghost" href="#projects">View projects</a>
+      </div>
+    </div>
+    <div class="photo">
+      <span class="initials" aria-hidden="true">HG</span>
+      <img src="profile.jpg" alt="Portrait of Harish Gulla" onerror="this.style.display='none'">
+    </div>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap">
+    <span class="label c-indigo">Who I am</span>
+    <h2>About</h2>
+    <div class="about-grid">
+      <div>
+        <p>I am a Computer Science and Engineering (IoT) graduate with hands-on experience in Python, MySQL, Tableau and Power BI. I clean and model data, design dashboards around the KPIs that matter, and explain the findings in plain language.</p>
+        <p>I enjoy process improvement and building intelligent applications that support real business decisions. On the AI and ML side, I have trained image classification and recognition models in Python, including a Vision Transformer, and completed an AI and ML internship.</p>
+      </div>
+      <ul class="facts">
+        <li><b>Based in</b>Bengaluru, India</li>
+        <li><b>Education</b>B.Tech CSE (IoT), 2026</li>
+        <li><b>Focus</b>Data analytics, AI and ML engineering</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <span class="label c-teal">What I use</span>
+    <h2>Skills</h2>
+    <div class="skill-groups">
+      <div>
+        <h3>Analytics and BI</h3>
+        <ul class="tags"><li>Power BI</li><li>Tableau</li><li>Microsoft Excel</li><li>DAX</li><li>Power Query</li><li>Dashboard Development</li></ul>
+      </div>
+      <div>
+        <h3>Programming and Data</h3>
+        <ul class="tags"><li>Python</li><li>Python OOP</li><li>MySQL</li><li>SQL</li><li>Data Cleaning</li><li>Data Analysis</li></ul>
+      </div>
+      <div>
+        <h3>Applied AI</h3>
+        <ul class="tags"><li>Deep Learning</li><li>Computer Vision</li><li>OpenCV</li><li>Machine Learning</li><li>Vision Transformer</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <span class="label c-orange">What I have built</span>
+    <h2>Projects</h2>
+
+    <article class="project">
+      <div>
+        <h3>HR Data Analytics Dashboard</h3>
+        <span class="label kind c-amber">Power BI</span>
+      </div>
+      <div>
+        <p>An interactive dashboard that analyzes employee attrition, salary trends and workforce distribution, with KPIs for HR decision-making. I cleaned and transformed the source data before modelling it.</p>
+        <ul class="tags"><li>Excel</li><li>SQL</li><li>Power Query</li><li>DAX</li></ul>
+      </div>
+    </article>
+
+    <article class="project">
+      <div>
+        <h3>E-Commerce Data Analytics Dashboard</h3>
+        <p class="label kind c-rose">Power BI</p>
+      </div>
+      <div>
+        <p>Cleaned and analyzed e-commerce sales data to find revenue trends and customer purchasing patterns. The dashboards track Total Sales, Profit, Orders, Customer Segments and Regional Performance.</p>
+        <ul class="tags"><li>Power BI</li><li>SQL</li><li>Excel</li><li>Power Query</li><li>DAX</li></ul>
+      </div>
+    </article>
+
+    <article class="project">
+      <div>
+        <h3>Corn Leaf Disease Detection</h3>
+        <span class="label kind c-purple">Deep learning</span>
+      </div>
+      <div>
+        <p>A Vision Transformer (ViT) model that classifies corn leaf diseases from images, to support better agricultural productivity.</p>
+        <ul class="tags"><li>Python</li><li>Deep Learning</li><li>Computer Vision</li><li>ViT</li></ul>
+      </div>
+    </article>
+
+    <article class="project">
+      <div>
+        <h3>Sign Language Detection System</h3>
+        <span class="label kind c-teal">Computer vision</span>
+      </div>
+      <div>
+        <p>A real-time sign language recognition system that improves communication accessibility, built with Python and computer vision techniques.</p>
+        <ul class="tags"><li>Python</li><li>OpenCV</li><li>Machine Learning</li></ul>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <span class="label c-purple">Where I have worked and studied</span>
+    <h2>Experience and education</h2>
+    <div class="entry">
+      <div class="when">Dec 2025 – Apr 2026</div>
+      <div><span class="label c-green">Internship</span><h3>Embedded Systems Intern</h3><p>Slash Mark IT Solutions</p></div>
+    </div>
+    <div class="entry">
+      <div class="when">May 2025 – Jul 2025</div>
+      <div><span class="label c-orange">Internship</span><h3>AI and ML Intern</h3><p>TriaRight Solutions LLP, Hyderabad</p></div>
+    </div>
+    <div class="entry">
+      <div class="when">2022 – 2026</div>
+      <div><span class="label c-indigo">Education</span><h3>B.Tech, Computer Science and Engineering (IoT)</h3><p>RVR and JC College of Engineering, Guntur. CGPA 8.09</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="certifications">
+  <div class="wrap">
+    <span class="label c-rose">Proof of learning</span>
+    <h2>Certifications</h2>
+    <div class="entry">
+      <div class="when">Forage</div>
+      <div>
+        <span class="label c-rose">Certification</span>
+        <h3>Deloitte Data Analytics Job Simulation</h3>
+        <p>A practical simulation covering data cleaning, business data analysis, interactive dashboards and presenting data-driven recommendations.</p>
+      </div>
+    </div>
+    <div class="entry">
+      <div class="when">HackerRank</div>
+      <div>
+        <span class="label c-rose">Certification</span>
+        <h3>Python Certificate</h3>
+        <p>Skills certification in Python programming, awarded by HackerRank.</p>
+      </div>
+    </div>
+    <div class="entry">
+      <div class="when">IBM</div>
+      <div>
+        <span class="label c-rose">Certification</span>
+        <h3>AI Fundamentals</h3>
+        <p>Foundational certification in artificial intelligence concepts, awarded by IBM.</p>
+      </div>
+    </div>
+    <div class="entry">
+      <div class="when">Databricks</div>
+      <div>
+        <span class="label c-rose">Certification</span>
+        <h3>Databricks Accredited Generative AI Fundamentals</h3>
+        <p>Accreditation in generative AI fundamentals, awarded by Databricks.</p>
+      </div>
+    </div>
+    <div class="entry">
+      <div class="when">SSRDP</div>
+      <div>
+        <span class="label c-rose">Certification</span>
+        <h3>Life Skill Training Program</h3>
+        <p>Life skills training program completed with SSRDP.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <span class="label c-green">Let's talk</span>
+    <h2>Contact</h2>
+    <ul class="contact-list">
+      <li><i class="fas fa-envelope"></i><a href="mailto:harigulla65@gmail.com">harigulla65@gmail.com</a></li>
+      <li><i class="fas fa-phone"></i><a href="tel:+917337026037">+91 7337026037</a></li>
+      <li><i class="fab fa-github"></i><a href="https://github.com/harigulla-123" target="_blank" rel="noopener">github.com/harigulla-123</a></li>
+      <li><i class="fab fa-linkedin"></i><a href="https://www.linkedin.com/in/harish-gulla-software-engineer" target="_blank" rel="noopener">LinkedIn profile</a></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Harish Gulla</div>
+</footer>
+
+</body>
+</html>
